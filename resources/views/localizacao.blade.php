@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -41,6 +42,7 @@
                 opacity: 0;
                 transform: translateY(-30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -148,6 +150,7 @@
             from {
                 opacity: 0;
             }
+
             to {
                 opacity: 1;
             }
@@ -168,17 +171,23 @@
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <h1>📍 Cadastro de Localização</h1>
         <p class="subtitle">Insira os detalhes da localização e acesso</p>
-        
+
         <form action="{{ route('localizacao.salva')}}" method="POST">
-        @csrf
+            @csrf
             <div class="form-group">
                 <label for="endereco">Endereço Completo <span class="required">*</span></label>
                 <textarea id="endereco" name="endereco" rows="3" required></textarea>
             </div>
+
+            <div class="form-group">
+                    <label for="quartos_quantidade">Imagens <span class="required">*</span></label>
+                    <input type="text" id="imagem" name="imagem" required>
+                </div>
 
             <div class="form-group">
                 <label for="entrega_chave_metodo">Método de Entrega da Chave <span class="required">*</span></label>
@@ -194,11 +203,13 @@
 
             <div class="form-group">
                 <label for="informacao_estacionamento">Informações de Estacionamento</label>
-                <textarea id="informacao_estacionamento" name="informacao_estacionamento" rows="3" placeholder="Ex: Vaga nº 10, estacionamento coberto, permitido 1 carro."></textarea>
+                <textarea id="informacao_estacionamento" name="informacao_estacionamento" rows="3"
+                    placeholder="Ex: Vaga nº 10, estacionamento coberto, permitido 1 carro."></textarea>
             </div>
 
             <div class="form-group">
-                <label for="calendario_disponibilidade">Calendario de Disponibilidade apartir de <span class="required">*</span></label>
+                <label for="calendario_disponibilidade">Calendario de Disponibilidade apartir de <span
+                        class="required">*</span></label>
                 <input type="date" id="calendario_disponibilidade" name="calendario_disponibilidade" required>
             </div>
 
@@ -215,4 +226,5 @@
         </div>
     </div>
 </body>
+
 </html>

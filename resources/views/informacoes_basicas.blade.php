@@ -169,7 +169,7 @@
         <h1>🏠 Cadastro de Locações</h1>
         <p class="subtitle">Preencha os dados da sua propriedade</p>
         
-        <form action="{{route('informacao.salva')}}" method="POST">
+        <form action="{{route('informacaosalva')}}" method="POST">
         @csrf
             <div class="form-group">
                 <label for="propriedade_tipo">Tipo de Propriedade <span class="required">*</span></label>
