@@ -16,6 +16,6 @@ class localizacao extends Model
         'informacao_estacionamento',
         'calendario_disponibilidade',
         'duracao_estadia',
-        'Imagem'
+        'imagem'
     ];
 }

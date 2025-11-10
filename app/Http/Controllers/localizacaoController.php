@@ -20,6 +20,7 @@ class localizacaoController extends Controller
         $locacao->informacao_estacionamento = $request->input('informacao_estacionamento');
         $locacao->calendario_disponibilidade = $request->input('calendario_disponibilidade');
         $locacao->duracao_estadia = $request->input('duracao_estadia');
+        $locacao->imagem = $request->input('imagem');
         $locacao->save();
 
         return redirect('/tabela_basica');

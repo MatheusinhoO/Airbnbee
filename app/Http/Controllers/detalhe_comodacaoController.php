@@ -24,7 +24,6 @@ class detalhe_comodacaoController extends Controller
         $detalhe->permite_animais = $request->input('permite_animais');
         $detalhe->horario_check_in = $request->input('horario_check_in');
         $detalhe->horario_check_out = $request->input('horario_check_out');
-        $detalhe->Imagem = $request->input('Imagem');
         $detalhe->save();
 
         return redirect('/informações_basicas');
@@ -53,7 +52,7 @@ class detalhe_comodacaoController extends Controller
         $detalhe->horario_check_out = $request->input('horario_check_out');
         $detalhe->save();
 
-        return redirect('/atualizar_informacao/');
+        return redirect('/atualizar_localizacao/');
     }
 
     public function deletar_detalhes_comodacoes($id)
@@ -67,7 +66,7 @@ class detalhe_comodacaoController extends Controller
     {
         detalhe_c::where('id', $request->id_detalhe)->delete();
 
-        return redirect('/informacao_deletar/');
+        return redirect('/localizacao_deletar/');
     }
 
 }

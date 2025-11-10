@@ -50,7 +50,7 @@ class informacao_basicaController extends Controller
         $informacao->politica_cancelamento = $request->input('politica_cancelamento');
         $informacao->save();
 
-        return redirect('/atualizar_localizacao/');
+        return redirect('/atualizar_detalhe/');
     }
 
     public function deletar_informacoes_basicas($id)
@@ -64,6 +64,6 @@ class informacao_basicaController extends Controller
     {
         informacoes_basicas::where('id', $request->id_informacao)->delete();
 
-        return redirect('/localizacao_deletar/');
+        return redirect('/detalhe_deletar/');
     }
 }

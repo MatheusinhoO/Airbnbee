@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('localizacao', function (Blueprint $table) {
-            $table->text('Imagem')->nullable();
+            $table->text('imagem')->nullable();
         });
     }
 
@@ -22,7 +22,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('localizacao', function (Blueprint $table) {
-            $table->dropColumn('Imagem');
+            $table->dropColumn('imagem');
         });
     }
 };

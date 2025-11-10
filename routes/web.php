@@ -40,6 +40,10 @@ Route::get('/escolha', function () {
     return view('escolha');
 })->name('escolha');
 
+Route::get('/texte', function () {
+    return view('Categoria_cadastrar');
+})->name('escolha');
+
 Route::get('/tabela_basica', [localizacaoController::class, 'mostra_localizacao'])->name('tabela');
 Route::post('/salva_locação', [detalhe_comodacaoController::class, 'cadastrar_detalhes'])->name('locacao.salva');
 
@@ -65,7 +69,7 @@ Route::get('/localizacao_deletar/{id}', [localizacaoController::class, 'deletar_
 
 Route::post('/deleta_localizacao', [localizacaoController::class, 'deletar_locacao'])->name('apaga_localizacao');
 
-Route::get('/Informações_deletar/{id}', [informacao_basicaController::class, 'deletar_informacoes_basicas']);
+Route::get('/Informacoes_deletar/{id}', [informacao_basicaController::class, 'deletar_informacoes_basicas']);
 
 Route::post('/deleta_informacao', [informacao_basicaController::class, 'deletar_informacoes'])->name('apaga_informacoes_basicas');
 

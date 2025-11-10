@@ -281,10 +281,10 @@
             @foreach($locacao as $i)
             <div class="property-card">
                 <div class="property-image">
-                    <img src="casa2.jpg" alt="">
+                    <img src="{{ asset($i->imagem) }}" alt="">
                 </div>
                 <div class="property-info">
-                    <img src="{{ asset($i->Imagem) }}" alt="">
+                   
                     <h3 class="property-address">{{ $i->endereco }}</h3>
                     <div class="property-availability">
                         Disponível: {{ $i->calendario_disponibilidade }}
